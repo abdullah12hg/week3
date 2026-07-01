@@ -1,0 +1,85 @@
+# Week 5 Documentation
+
+## 1.1 Problem Statement
+
+Develop a Python program that helps a café cashier calculate a customer's bill automatically based on the quantity of coffee, tea, and sandwiches ordered. The program should calculate the total price and print a receipt.
+
+---
+
+## 1.2 Inputs
+
+- Customer name
+- Coffee quantity
+- Tea quantity
+- Sandwich quantity
+
+---
+
+## 1.3 Outputs
+
+- Customer name
+- Coffee quantity
+- Tea quantity
+- Sandwich quantity
+- Total bill (RM)
+
+---
+
+## 1.4 Typical Process Flow
+
+1. Start the program.
+2. Input the customer's name.
+3. Input the quantity of coffee.
+4. Input the quantity of tea.
+5. Input the quantity of sandwiches.
+6. Calculate the total bill.
+7. Print the receipt with the customer details and total amount.
+8. End the program.
+
+---
+
+## 1.5 Constraints
+
+- Coffee price = RM8.50 each
+- Tea price = RM6.00 each
+- Sandwich price = RM12.00 each
+- Item quantities must be whole numbers (integers).
+- Item quantities cannot be negative.
+
+---
+
+# 2. Problem Decomposition
+
+The problem can be divided into the following tasks:
+
+1. Get customer information.
+2. Get the quantity of each menu item.
+3. Calculate the total bill.
+4. Display the receipt.
+5. End the program.
+
+---
+
+# 3. Pseudocode
+
+START
+
+Input customer name
+
+Input coffee quantity
+
+Input tea quantity
+
+Input sandwich quantity
+
+Calculate total:
+    total = (coffee × 8.50) + (tea × 6.00) + (sandwich × 12.00)
+
+Print receipt:
+    Customer name
+    Coffee quantity
+    Tea quantity
+    Sandwich quantity
+    Total bill
+
+END
